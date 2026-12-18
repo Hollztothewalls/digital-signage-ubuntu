@@ -1,0 +1,16 @@
+# signage.conf: settings for this machine.
+# Copy this file to signage.conf and edit it before running the installers:
+#   cp signage.conf.example signage.conf
+# signage.conf is in .gitignore, so each machine keeps its own copy.
+
+# User that auto-logs in and runs the screens
+SIGNAGE_USER=signage
+
+# Number of screens connected to this machine
+SCREEN_COUNT=4
+
+# Folder that holds the ad videos (must be readable by SIGNAGE_USER)
+VIDEO_DIR=/path/to/media
+
+# Display mpv draws on (check with: echo $DISPLAY on the signage desktop)
+DISPLAY_NUM=:0

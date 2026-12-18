@@ -1,0 +1,7 @@
+# Videos are copied to each machine separately
+*.mp4
+*.mov
+*.mkv
+
+# Per-machine settings (copied from signage.conf.example)
+signage.conf

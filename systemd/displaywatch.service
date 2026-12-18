@@ -1,0 +1,14 @@
+# Template: install-user.sh fills in @REPO_DIR@ and installs this file to
+# ~/.config/systemd/user/displaywatch.service. Don't copy it by hand.
+
+[Unit]
+Description=Restart signage screens when displays reconnect
+After=graphical-session.target
+
+[Service]
+ExecStart=@REPO_DIR@/displaywatch.sh
+Restart=always
+RestartSec=5
+
+[Install]
+WantedBy=graphical-session.target
