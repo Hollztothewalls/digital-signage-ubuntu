@@ -174,7 +174,7 @@ This was tested over the course of a month. I encountered and mitigated the foll
 
 ### sudo systemctl --user failed
 
-     DBUS_SESSION_BUS_ADDRESS -> Was using the sudo users account for the session. Killing that session or using 
+ DBUS_SESSION_BUS_ADDRESS -> Was using the sudo users account for the session. Killing that session or using 
 
 ``` bash
      sudo systemctl --user --machine=signage@host <command> <service>
