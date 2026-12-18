@@ -2,7 +2,7 @@
 
 A light(enough)weight, self-healing digital signage system for Ubuntu. A single Linux PC drives multiple displays. Each display loops a video or displays an image and recovers on its own from crashes, reboots, power cuts and displays being switched off overnight.
 
-It's built from standard Linux pieces (mpv, systemd user services, GNOME auto-login and udev). There's no licence, no cloud dependency.
+It's built from standard Linux pieces (mpv, systemd user services, GNOME auto-login and udev). There's no commercial licence, no cloud dependency.
 
 ## Disclaimer:
 
